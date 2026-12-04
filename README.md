@@ -5,7 +5,7 @@
 
 Synced automatically by SolveSync.
 
-**Total solved:** 217
+**Total solved:** 218
 
 ## Codeforces
 
@@ -21,7 +21,7 @@ Solutions by Kothapally-Anjan-Reddy, organized by difficulty rating.
 
 Solutions organized by primary topic folder.
 
-**Solved:** 217
+**Solved:** 218
 
 | Topic | Solved |
 | --- | --- |
@@ -36,7 +36,7 @@ Solutions organized by primary topic folder.
 | stack | 2 |
 | string | 22 |
 | tree | 16 |
-| two-pointers | 6 |
+| two-pointers | 7 |
 
 ## CSES
 
@@ -78,5 +78,5 @@ Solutions from Repovive contests and practice.
 | --- | --- |
 | — | 0 |
 
-*Last updated: 2026-11-30*
+*Last updated: 2026-12-04*
 <!-- solvesync:end -->
