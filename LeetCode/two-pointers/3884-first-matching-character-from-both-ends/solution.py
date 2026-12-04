@@ -1,9 +1,9 @@
 class Solution:
     def firstMatchingIndex(self, s: str) -> int:
-        left,right=0,len(s)-1
-        while left<=right:
+        left=0
+        n=len(s)
+        for right in range(n-1,n-2-(n//2),-1):
             if s[left]==s[right]:
                 return left
             left+=1
-            right-=1
         return -1
