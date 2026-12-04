@@ -7,10 +7,10 @@ class Solution:
                 m1+=s1[i]
                 m2+=s2[i]
             else:
-                if len(m1)>0:
+                if m1!="":
                     result.append([m1,m2])
                     m1,m2="",""
-        if s1[-1]!=s2[-1]:
+        if m1!="":
             result.append([m1,m2])
 
         return result
