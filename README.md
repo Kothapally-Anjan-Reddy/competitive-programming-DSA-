@@ -5,7 +5,7 @@
 
 Synced automatically by SolveSync.
 
-**Total solved:** 224
+**Total solved:** 225
 
 ## Codeforces
 
@@ -21,11 +21,11 @@ Solutions by Kothapally-Anjan-Reddy, organized by difficulty rating.
 
 Solutions organized by primary topic folder.
 
-**Solved:** 224
+**Solved:** 225
 
 | Topic | Solved |
 | --- | --- |
-| array | 117 |
+| array | 118 |
 | database | 3 |
 | design | 1 |
 | dynamic-programming | 1 |
