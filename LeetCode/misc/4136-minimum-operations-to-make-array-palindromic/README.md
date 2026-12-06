@@ -6,7 +6,7 @@
 
 | Language | Runtime | Memory | Date | Submission |
 | --- | --- | --- | --- | --- |
-| [Python3](./solution.py) | 651 ms | 43 MB | 2026-12-06 | [link](https://leetcode.com/submissions/detail/2210975792/) |
+| [Python3](./solution.py) | 332 ms | 46.1 MB | 2026-12-06 | [link](https://leetcode.com/submissions/detail/2210981665/) |
 
 ## Problem
 

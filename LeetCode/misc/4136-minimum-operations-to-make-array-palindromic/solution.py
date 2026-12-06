@@ -1,48 +1,33 @@
-class DSU:
-    def __init__(self):
-        self.parent={}
-        self.size={}
-    
-    def find(self,x):
-        if x not in self.parent:
-            self.parent[x]=x
-            self.size[x]=1
-        
-        if self.parent[x]!=x:
-            self.parent[x]=self.find(self.parent[x])
-        
-        return self.parent[x]
-    
-    def union(self,a,b):
-        root_a=self.find(a)
-        root_b=self.find(b)
-
-        if root_a==root_b: return False
-
-        if self.size[root_a]<self.size[root_b]:
-            root_a,root_b=root_b,root_a
-        
-        self.parent[root_b]=root_a
-        self.size[root_a]+=self.size[root_b]
-
-        return True
-    
-    def connected(self,a,b):
-        return self.find(a)==self.find(b)
-
 class Solution:
     def minOperations(self, nums: list[int]) -> int:
-        obj=DSU()
-        steps=0
-        n=len(nums)
-        l,r=0,n-1
+        ids = {x: i for i, x in enumerate(set(nums))}
 
-        while l<r:
-            a=nums[l]
-            b=nums[r]
-            if obj.union(a,b):
-                steps+=1
-            l+=1
-            r-=1
-        
+        k = len(ids)
+        parent = list(range(k))
+        size = [1] * k
+
+        def find(x):
+            while parent[x] != x:
+                parent[x] = parent[parent[x]]
+                x = parent[x]
+            return x
+
+        steps = 0
+        l, r = 0, len(nums) - 1
+
+        while l < r:
+            a = find(ids[nums[l]])
+            b = find(ids[nums[r]])
+
+            if a != b:
+                if size[a] < size[b]:
+                    a, b = b, a
+
+                parent[b] = a
+                size[a] += size[b]
+                steps += 1
+
+            l += 1
+            r -= 1
+
         return steps
