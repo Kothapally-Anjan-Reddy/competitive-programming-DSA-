@@ -17,13 +17,15 @@ class DSU:
         root_a=self.find(a)
         root_b=self.find(b)
 
-        if root_a==root_b: return
+        if root_a==root_b: return False
 
         if self.size[root_a]<self.size[root_b]:
             root_a,root_b=root_b,root_a
         
         self.parent[root_b]=root_a
         self.size[root_a]+=self.size[root_b]
+
+        return True
     
     def connected(self,a,b):
         return self.find(a)==self.find(b)
@@ -38,8 +40,7 @@ class Solution:
         while l<r:
             a=nums[l]
             b=nums[r]
-            if not obj.connected(a,b):
-                obj.union(a,b)
+            if obj.union(a,b):
                 steps+=1
             l+=1
             r-=1
