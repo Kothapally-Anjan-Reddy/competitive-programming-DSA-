@@ -5,7 +5,7 @@
 
 Synced automatically by SolveSync.
 
-**Total solved:** 229
+**Total solved:** 230
 
 ## Codeforces
 
@@ -21,7 +21,7 @@ Solutions by Kothapally-Anjan-Reddy, organized by difficulty rating.
 
 Solutions organized by primary topic folder.
 
-**Solved:** 229
+**Solved:** 230
 
 | Topic | Solved |
 | --- | --- |
@@ -34,7 +34,7 @@ Solutions organized by primary topic folder.
 | math | 13 |
 | misc | 22 |
 | stack | 2 |
-| string | 24 |
+| string | 25 |
 | tree | 16 |
 | two-pointers | 7 |
 
@@ -78,5 +78,5 @@ Solutions from Repovive contests and practice.
 | --- | --- |
 | — | 0 |
 
-*Last updated: 2026-12-06*
+*Last updated: 2026-12-07*
 <!-- solvesync:end -->
