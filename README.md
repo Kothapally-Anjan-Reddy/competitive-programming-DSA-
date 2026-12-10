@@ -5,7 +5,7 @@
 
 Synced automatically by SolveSync.
 
-**Total solved:** 47
+**Total solved:** 48
 
 ## Codeforces
 
@@ -41,7 +41,7 @@ Solutions from the CSES Problem Set, organized by section.
 
 Solutions organized by difficulty rating.
 
-**Solved:** 47
+**Solved:** 48
 
 | Difficulty | Solved |
 | --- | --- |
@@ -65,6 +65,7 @@ Solutions organized by difficulty rating.
 | 1285 | 1 |
 | 1297 | 1 |
 | 1300 | 1 |
+| 1450 | 1 |
 | 1467 | 1 |
 | 1540 | 1 |
 | 1651 | 1 |
