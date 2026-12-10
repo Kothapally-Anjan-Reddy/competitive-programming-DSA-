@@ -15,5 +15,6 @@ A.sort(reverse=True)
 for a,b in A:
     res[a-1]+=res[b-1]
 
-for num in res:
+for num in res[:-1]:
     print(num,end=" ")
+print(res[-1])
