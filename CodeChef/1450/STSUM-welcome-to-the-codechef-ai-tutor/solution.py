@@ -16,4 +16,4 @@ for a,b in A:
     res[a-1]+=res[b-1]
 
 for num in res:
-    print(num," ",end="")
+    print(num,end=" ")
