@@ -6,7 +6,7 @@
 
 | Language | Runtime | Memory | Date | Submission |
 | --- | --- | --- | --- | --- |
-| [Python](./solution.py) | — | — | 2026-12-10 | [link](https://www.codechef.com/problems/STSUM) |
+| [Python](./solution.py) | — | — | 2026-12-11 | [link](https://www.codechef.com/problems/STSUM) |
 
 ## Problem
 
