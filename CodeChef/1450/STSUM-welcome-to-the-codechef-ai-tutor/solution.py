@@ -17,7 +17,7 @@ for u in order:
             order.append(v)
 res=list(range(N+1))
 
-for u in reversed(order[1:]):
+for u in reversed(order):
     res[parent[u]]+=res[u]
 
 print(*res[1:])
