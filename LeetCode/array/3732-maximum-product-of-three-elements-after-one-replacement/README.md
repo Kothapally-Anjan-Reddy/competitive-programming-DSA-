@@ -9,6 +9,7 @@
 | Language | Runtime | Memory | Date | Submission |
 | --- | --- | --- | --- | --- |
 | [JavaScript](./solution.js) | 180 ms | 74 MB | 2025-11-02 | [link](https://leetcode.com/submissions/detail/1818254404/) |
+| [Python3](./solution.py) | 69 ms | 31.6 MB | 2026-12-12 | [link](https://leetcode.com/submissions/detail/2215057396/) |
 
 ## Problem
 
