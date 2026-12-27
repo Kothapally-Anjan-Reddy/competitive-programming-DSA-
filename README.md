@@ -5,7 +5,7 @@
 
 Synced automatically by SolveSync.
 
-**Total solved:** 246
+**Total solved:** 247
 
 ## Codeforces
 
@@ -21,7 +21,7 @@ Solutions by Kothapally-Anjan-Reddy, organized by difficulty rating.
 
 Solutions organized by primary topic folder.
 
-**Solved:** 246
+**Solved:** 247
 
 | Topic | Solved |
 | --- | --- |
@@ -31,7 +31,7 @@ Solutions organized by primary topic folder.
 | dynamic-programming | 1 |
 | hash-table | 16 |
 | linked-list | 6 |
-| math | 13 |
+| math | 14 |
 | misc | 25 |
 | stack | 2 |
 | string | 26 |
